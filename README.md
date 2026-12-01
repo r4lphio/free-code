@@ -15,6 +15,14 @@ This is an experiment in what AI agents can build and verify, not trading advice
 
 Each folder has a README with the steps to run the Python and, when the episode has one, to load the script in TradingView.
 
+## Prompts
+
+Free prompts from the build videos. Each folder has the prompt and the setup to do first.
+
+| Video | Prompt | Page |
+| --- | --- | --- |
+| One Prompt Built a Free Trading Journal. Then I Broke It. | [`trading-journal/`](trading-journal/) | https://r4lph.io/free |
+
 ## Get the code
 
 - Download an episode's zip from its page at https://r4lph.io/free-trading-systems. The zip has the same files as the folder here.
